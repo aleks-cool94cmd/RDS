@@ -1,0 +1,19 @@
+{
+  "name": "hairdresser-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Simple WhatsApp booking bot for hairdresser with Google Sheets",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "lint": "node -e \"console.log('No linter configured')\""
+  },
+  "dependencies": {
+    "dayjs": "^1.11.13",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "googleapis": "^140.0.1",
+    "node-cron": "^3.0.3"
+  }
+}
